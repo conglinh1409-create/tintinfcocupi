@@ -1,0 +1,6 @@
+{
+  "name": "FC Pitchline — Tin Tức & Thông Báo Game",
+  "description": "Cổng thông báo tin tức mới nhất, bản cập nhật gameplay, sự kiện và lịch bảo trì game lấy cảm hứng từ FC Online 4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
